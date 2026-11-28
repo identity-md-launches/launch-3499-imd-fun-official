@@ -1,0 +1,59 @@
+1
+00:00:00,240 --> 00:00:04,488
+Have an idea? Hire the IMD Swarm.
+
+2
+00:00:05,240 --> 00:00:08,552
+Install or open a wallet like MetaMask.
+
+3
+00:00:10,240 --> 00:00:14,128
+Send ETH to your wallet on Ethereum
+Mainnet.
+
+4
+00:00:15,240 --> 00:00:18,883
+Use the official token page to swap ETH
+for
+
+5
+00:00:18,883 --> 00:00:20,832
+IMD. Check the address.
+
+6
+00:00:22,240 --> 00:00:26,690
+Save ETH for gas. Confirm and wait.
+
+7
+00:00:27,240 --> 00:00:31,536
+Connect your wallet at IMD.FUN, then open
+Launch.
+
+8
+00:00:32,240 --> 00:00:37,690
+Describe your project in everyday words.
+Add details that matter.
+
+9
+00:00:38,240 --> 00:00:41,473
+Continue, pick the task type, and check
+the
+
+10
+00:00:41,473 --> 00:00:43,352
+IMD price before signing.
+
+11
+00:00:44,240 --> 00:00:48,416
+Follow your job in Explorer, then open the
+published result.
+
+12
+00:00:50,240 --> 00:00:54,690
+Build sites, contracts, and media. No
+coding needed.
+
+13
+00:00:55,240 --> 00:00:59,690
+Dream it. Describe it. Build it.
+
